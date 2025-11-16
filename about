@@ -1,0 +1,2 @@
+#!/bin/bash
+whiptail --title "About" --msgbox "User & Group Management System \nDevolped by: Ahmed Reda \nSupervised by: Eng\ Romany Nageh \n" 12 70
